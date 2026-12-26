@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Transactions | FundtTrack</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <script type="module" src="js/pages/transactions.js"></script>
+</head>
+<body>
+  <!-- The sidebar, top bar and footer are added by js/layout.js -->
+  <div class="main">
+    <main class="content">
+      <div class="page-head">
+        <div><h1>Transactions</h1><p>Every recorded payment. Open one to see its full path and verification history.</p></div>
+        <button class="btn btn-primary" id="add" type="button" hidden>Add transaction</button>
+      </div>
+      <form class="filters" id="filters" role="search">
+        <div class="field wide"><label for="search">Search</label><input type="search" id="search" name="search" maxlength="100" placeholder="ID, project or vendor"></div>
+        <div class="field"><label for="department">Department</label><select id="department" name="department"><option value="">All departments</option></select></div>
+        <div class="field"><label for="project">Project</label><select id="project" name="project"><option value="">All projects</option></select></div>
+        <div class="field"><label for="vendor">Vendor</label><select id="vendor" name="vendor"><option value="">All vendors</option></select></div>
+        <div class="field"><label for="payment">Payment</label><select id="payment" name="payment_status"><option value="">All</option><option value="paid">Paid</option><option value="pending">Pending</option><option value="failed">Failed</option></select></div>
+        <div class="field"><label for="verification">Verification</label><select id="verification" name="verification_status"><option value="">All</option><option value="verified">Verified</option><option value="pending">Pending</option><option value="rejected">Rejected</option></select></div>
+        <div class="field"><label for="from">From</label><input type="date" id="from" name="from"></div>
+        <div class="field"><label for="to">To</label><input type="date" id="to" name="to"></div>
+        <button class="btn" type="reset">Clear filters</button>
+      </form>
+      <section class="card table-card" id="list"></section>
+    </main>
+  </div>
+</body>
+</html>

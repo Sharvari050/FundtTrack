@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Log in | FundtTrack</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <script type="module" src="js/pages/login.js"></script>
+</head>
+<body>
+  <!-- The sidebar, top bar and footer are added by js/layout.js -->
+  <div class="main">
+    <main class="content">
+      <div class="narrow">
+        <div class="page-head"><div><h1>Your account</h1><p>You can explore all public records without logging in. An account keeps your feedback in one place.</p></div></div>
+        <section class="card">
+          <div class="tabs" role="tablist">
+            <button type="button" role="tab" id="tab-login" aria-selected="true" aria-controls="panel-login">Log in</button>
+            <button type="button" role="tab" id="tab-register" aria-selected="false" aria-controls="panel-register">Create account</button>
+          </div>
+          <div role="tabpanel" id="panel-login" aria-labelledby="tab-login">
+            <form id="login-form"><div id="login-fields"></div><div class="form-error" role="alert"></div>
+              <div class="form-actions"><button class="btn btn-primary" type="submit">Log in</button></div></form>
+          </div>
+          <div role="tabpanel" id="panel-register" aria-labelledby="tab-register" hidden>
+            <form id="register-form"><div id="register-fields"></div><div class="form-error" role="alert"></div>
+              <div class="form-actions"><button class="btn btn-primary" type="submit">Create account</button></div></form>
+          </div>
+        </section>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

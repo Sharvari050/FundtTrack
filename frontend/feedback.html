@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Feedback | FundtTrack</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <script type="module" src="js/pages/feedback.js"></script>
+</head>
+<body>
+  <!-- The sidebar, top bar and footer are added by js/layout.js -->
+  <div class="main">
+    <main class="content">
+      <div class="page-head"><div>
+        <h1>Feedback</h1>
+        <p>Share an opinion, suggest an improvement or report a transaction that looks wrong. No account is needed.</p>
+      </div></div>
+      <div class="grid grid-2">
+        <section class="card">
+          <div class="card-head"><h2>Send a message</h2></div>
+          <form id="feedback-form"><div id="fields"></div><div class="form-error" role="alert"></div>
+            <div class="form-actions"><button class="btn btn-primary" type="submit">Send feedback</button></div></form>
+        </section>
+        <div class="stack">
+          <section class="card">
+            <div class="card-head"><h2>Check the status</h2></div>
+            <form id="status-form"><div class="field"><label for="code">Reference code</label><input id="code" required maxlength="20" placeholder="FB-…" autocomplete="off"></div>
+              <div class="form-actions"><button class="btn" type="submit">Check status</button></div></form>
+            <div id="status-result" aria-live="polite"></div>
+          </section>
+          <section class="card table-card" id="mine" hidden>
+            <div class="card-head"><h2>Your feedback</h2></div><div id="mine-list"></div>
+          </section>
+        </div>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

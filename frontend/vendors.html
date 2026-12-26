@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vendors | FundtTrack</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <script type="module" src="js/pages/vendors.js"></script>
+</head>
+<body>
+  <!-- The sidebar, top bar and footer are added by js/layout.js -->
+  <div class="main">
+    <main class="content">
+      <div class="page-head">
+        <div><h1>Vendors</h1><p>Companies that received payments, and for which projects.</p></div>
+        <button class="btn btn-primary" id="add" type="button" hidden>Add vendor</button>
+      </div>
+      <form class="filters" id="filters" role="search">
+        <div class="field wide"><label for="search">Search</label><input type="search" id="search" name="search" maxlength="100" placeholder="Name, code or category"></div>
+      </form>
+      <section class="card table-card" id="list"></section>
+    </main>
+  </div>
+</body>
+</html>

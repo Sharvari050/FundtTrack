@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dashboard | FundtTrack</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <script src="/lib/chart.js" defer></script>
+  <script type="module" src="js/pages/dashboard.js"></script>
+</head>
+<body>
+  <!-- The sidebar, top bar and footer are added by js/layout.js -->
+  <div class="main">
+    <main class="content">
+      <div class="page-head"><div>
+        <h1>Where the money goes</h1>
+        <p>Follow institutional funds from allocation to the work they paid for.</p>
+      </div></div>
+      <div class="stack">
+        <section class="grid grid-3" id="totals" aria-label="Fund totals"></section>
+        <section class="card counts" id="counts" aria-label="Record counts"></section>
+        <section class="card">
+          <div class="card-head">
+            <div><h2>Flow of funds</h2><p>Paid transactions only. Hover to follow a path, or click a box to see its details.</p></div>
+            <div class="field"><label class="visually-hidden" for="flow-department">Show department</label>
+              <select id="flow-department"><option value="">All departments</option></select></div>
+          </div>
+          <div class="sankey-scroll"><div class="sankey-inner" id="sankey"></div></div>
+          <details class="data-table"><summary>View as table</summary><div id="flow-table"></div></details>
+        </section>
+        <div class="grid grid-charts">
+          <section class="card">
+            <div class="card-head"><div><h2>Allocated and utilized funds</h2><p>The whole circle is the allocated budget</p></div></div>
+            <div class="chart-box"><canvas id="pie" role="img" aria-label="Pie chart of utilized and remaining funds"></canvas></div>
+            <details class="data-table"><summary>View as table</summary><div id="pie-table"></div></details>
+          </section>
+          <section class="card">
+            <div class="card-head"><div><h2>Expenditure by department</h2><p>Click a bar to open the department</p></div></div>
+            <div class="chart-box"><canvas id="bar" role="img" aria-label="Bar chart of expenditure by department"></canvas></div>
+            <details class="data-table"><summary>View as table</summary><div id="bar-table"></div></details>
+          </section>
+        </div>
+        <section class="card">
+          <div class="card-head"><div><h2>Monthly expenditure</h2><p>Paid transactions, up to the latest 12 months</p></div></div>
+          <div class="chart-box"><canvas id="line" role="img" aria-label="Line chart of monthly expenditure"></canvas></div>
+          <details class="data-table"><summary>View as table</summary><div id="line-table"></div></details>
+        </section>
+        <section class="card table-card">
+          <div class="card-head"><div><h2>Recent transactions</h2><p id="verified"></p></div><a class="btn btn-small" href="transactions.html">View all</a></div>
+          <div id="recent"></div>
+        </section>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

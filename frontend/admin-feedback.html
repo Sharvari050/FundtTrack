@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Manage feedback | FundtTrack</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <script type="module" src="js/pages/admin-feedback.js"></script>
+</head>
+<body>
+  <!-- The sidebar, top bar and footer are added by js/layout.js -->
+  <div class="main">
+    <main class="content">
+      <div class="page-head"><div><h1>Manage feedback</h1><p>Read messages from the public, update their status and reply.</p></div></div>
+      <form class="filters" id="filters">
+        <div class="field"><label for="status">Status</label><select id="status" name="status"><option value="">All statuses</option></select></div>
+        <div class="field"><label for="type">Type</label><select id="type" name="type"><option value="">All types</option></select></div>
+      </form>
+      <section class="card table-card" id="list"></section>
+    </main>
+  </div>
+</body>
+</html>

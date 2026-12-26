@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Verification | FundtTrack</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <script type="module" src="js/pages/verification.js"></script>
+</head>
+<body>
+  <!-- The sidebar, top bar and footer are added by js/layout.js -->
+  <div class="main">
+    <main class="content">
+      <div class="page-head"><div><h1>Verification</h1><p>Check each payment against its documents, then record the result. Every change is kept in the history.</p></div></div>
+      <form class="filters" id="filters">
+        <div class="field wide"><label for="search">Search</label><input type="search" id="search" name="search" maxlength="100" placeholder="ID, description, project or vendor"></div>
+        <div class="field"><label for="status">Status</label><select id="status" name="verification_status"><option value="pending">Pending</option><option value="verified">Verified</option><option value="rejected">Rejected</option></select></div>
+      </form>
+      <div class="stack">
+        <section class="card table-card" id="list"></section>
+        <section class="card table-card"><div class="card-head"><h2>Latest changes</h2></div><div id="history"></div></section>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
